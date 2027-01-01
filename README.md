@@ -69,8 +69,8 @@ Arqonara provides game hosting and server solutions focused on high performance,
 </p>
 
 <p align="center">
-  <img src="assets/activity-graph.svg?v=1798757079" alt="Contribution activity graph" />
-  <img src="assets/activity-graph-heatmap.svg?v=1798757079" alt="Contribution heatmap" />
+  <img src="assets/activity-graph.svg?v=1798843792" alt="Contribution activity graph" />
+  <img src="assets/activity-graph-heatmap.svg?v=1798843792" alt="Contribution heatmap" />
 </p>
 
 
